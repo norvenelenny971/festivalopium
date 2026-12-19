@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Opivm, festival de rap rage</title>
+  <meta name="description" content="Trois jours de rap rage et de trap gothique, du 11 au 13 juin 2027 à Vitry-sur-Seine.">
+  <link rel="icon" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-entete">
+    <a class="logo" href="index.html">Opivm</a>
+    <nav aria-label="Navigation principale">
+      <ul class="menu">
+        <li><a href="index.html" aria-current="page">Accueil</a></li>
+        <li><a href="programmation.html">Programmation</a></li>
+        <li><a href="jeu.html">Jeu</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1><img src="assets/images/opivm.jpg" alt="Opivm" width="1800" height="900"></h1>
+
+    <div class="intro">
+      <p>Trois jours de rap rage et de trap gothique, du 11 au 13 juin 2027 à Vitry-sur-Seine</p>
+      <a class="bouton" href="programmation.html">Voir la programmation</a>
+    </div>
+
+    <section class="affiche">
+      <h2>À l'affiche</h2>
+
+      <section class="affiche-jour">
+        <h3>Vendredi 11 juin</h3>
+        <ul id="vendredi"></ul>
+      </section>
+
+      <section class="affiche-jour">
+        <h3>Samedi 12 juin</h3>
+        <ul id="samedi"></ul>
+      </section>
+
+      <section class="affiche-jour">
+        <h3>Dimanche 13 juin</h3>
+        <ul id="dimanche"></ul>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-pied">
+    <p>Opivm, du 11 au 13 juin 2027, Halle Carbone, Vitry-sur-Seine</p>
+    <p>Projet BUT 2 MMI. Festival fictif : programmation imaginaire, les artistes cités n'y participent pas.</p>
+  </footer>
+
+  <script src="js/Scene.js"></script>
+  <script src="js/Evenement.js"></script>
+  <script src="js/Concert.js"></script>
+  <script src="js/Atelier.js"></script>
+  <script src="data/evenements.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
