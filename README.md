@@ -52,10 +52,6 @@ assets/                images et polices
 | 4 | Grille des cartes en Grid, barre de filtres en Flexbox | L'image de la tête d'affiche passait sous le texte selon la largeur de l'écran |
 | 5 | `Concert` et `Atelier` héritent de `Evenement` | |
 | 6 | Classe `Scene` : un événement a une scène | |
-| 7 | Cartes générées en JavaScript avec `carte()`, `map` et `join` | Première version avec des modules, trop compliquée : remplacée par de simples `<script>` |
-| 8 | Boutons par jour avec `afficher` et `activer` | |
-| 10 | Recherche, tri et compteur | Garder le jour, la scène et le mot cherché en même temps : une seule fonction prépare la liste |
-| 14 | Tirage au sort et mini-jeu « L'affiche mystère » | La boucle `while` pouvait tourner à l'infini s'il ne restait qu'un événement : condition ajoutée sur `liste.length` |
 
 ## Crédits
 
