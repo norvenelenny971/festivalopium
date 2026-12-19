@@ -1,0 +1,113 @@
+.filtres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.filtres button {
+  min-height: 3rem;
+  padding: 0.5rem 1.1rem;
+  border: 2px solid #ffffff;
+  background: #000000;
+  color: #ffffff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.filtres button.actif {
+  background: #ffffff;
+  color: #000000;
+  font-weight: 600;
+}
+
+.barre-filtres {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.champ {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.champ select,
+.champ input {
+  min-height: 3rem;
+  padding: 0.5rem 0.75rem;
+  border: 2px solid #ffffff;
+  background: #000000;
+  color: #ffffff;
+  font: inherit;
+}
+
+.champ-large { flex: 1 1 14rem; }
+
+#compteur { margin-top: 1.5rem; }
+
+/* auto-fill et minmax plutôt que trois media queries :
+   le navigateur calcule le nombre de colonnes selon la place disponible. */
+#programme {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  grid-auto-flow: dense;
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.carte {
+  display: flex;
+  flex-direction: column;
+  padding: 1.25rem;
+  border: 2px solid #ffffff;
+}
+
+.carte h2 {
+  margin: 0.5rem 0 0.25rem;
+  font-size: 2.25rem;
+}
+
+.resume {
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.pied {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  margin-top: auto;
+  padding-top: 1.25rem;
+}
+
+.jour { text-transform: capitalize; }
+
+.carte[data-type="Atelier"] {
+  background: #ffffff;
+  color: #000000;
+}
+
+.carte:only-child { animation: arrivee 0.5s; }
+
+@keyframes arrivee {
+  from { opacity: 0; filter: blur(20px); }
+  to { opacity: 1; filter: blur(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carte:only-child { animation: none; }
+}
+
+/* Sur téléphone la grille n'a qu'une colonne : span 2 ferait déborder la page. */
+@media (min-width: 48em) {
+  .carte[data-id="1"] {
+    grid-column: span 2;
+    padding-right: 54%;
+    background: #000000 url("../assets/images/une.jpg") right bottom / 46% auto no-repeat;
+  }
+
+  .carte[data-id="1"] h2 { font-size: 2.75rem; }
+}
